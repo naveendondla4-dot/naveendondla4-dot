@@ -3,6 +3,7 @@
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="naveendondla4-dot's GitHub profile" src="dark_mode.svg" />
 </picture>
+
 # Hi 👋, I'm Naveen Dondla
 
 ### Aspiring Python Developer | Web Developer
